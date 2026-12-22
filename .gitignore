@@ -1,15 +1,20 @@
-# Ambiente virtual
-env/
-.env/
+# Configurações locais e segredos
 .env
+.env.*
+!.env.example
 *.pem
+
+# Ambientes virtuais
+env/
 venv/
 .venv/
 ENV/
 
-# Arquivos cache do Python
+# Cache do Python
 __pycache__/
-*.pyc
+*.py[cod]
 
-# Base de dados
+# Arquivos de banco locais/temporários
 *.db
+*.sqlite
+*.sqlite3
